@@ -1,0 +1,19 @@
+.DS_Store
+.trash/
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pixi/
+*.egg
+
+# Environment files (never commit secrets)
+.env
+.env.*
+
+# Lock file (regenerated on pixi install)
+pixi.lock

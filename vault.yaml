@@ -1,0 +1,35 @@
+vault:
+  name: "My Knowledge Vault"
+
+folders:
+  zettelkasten: "000 Zettelkasten"
+  projects: "010 Projects"
+  tools: "020 Tools"
+  ai: "030 AI"
+  personal: "040 Personal"
+  work: "050 Work"
+  tech_notes: "060 Tech Notes"
+  anki: "070 Anki"
+  references: "080 References"
+  archive: "999 Archive"
+  attachments: "Files"
+  templates: "Templates"
+
+paths:
+  plans_dir: "060 Tech Notes/Claude Code Plans"
+  plans_config: "060 Tech Notes/Claude Code Plans/plan-sources.json"
+  tech_notes_dir: "060 Tech Notes"
+
+stale:
+  skip_folders: ["Claude Code Plans", "Claude Code Prompts"]
+  fast_moving_subfolders: ["AI", "AWS", "ML", "Python"]
+  fast_moving_keywords: ["aws", "ai", "llm", "ml", "python", "docker", "kubernetes"]
+  thresholds:
+    fast_days: 183
+    stable_days: 365
+
+broken_links:
+  skip_folders: [".obsidian", ".git", "src", ".pixi"]
+
+convert_docs:
+  skip_components: ["node_modules"]
